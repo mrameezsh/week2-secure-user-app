@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Profile</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>User Profile</h1>
+
+    <p><strong>ID:</strong> <%= user.id %></p>
+    <p><strong>Username:</strong> <%= user.username %></p>
+    <p><strong>Name:</strong> <%= user.name %></p>
+    <p><strong>Email:</strong> <%= user.email %></p>
+    <p><strong>Role:</strong> <%= user.role %></p>
+
+    <p class="success">Password is not displayed because it is securely hashed in the database.</p>
+
+    <div class="links">
+      <a href="/">Home</a>
+      <a href="/logout">Logout</a>
+    </div>
+  </main>
+</body>
+</html>
